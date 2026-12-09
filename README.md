@@ -9,7 +9,7 @@
 
 <br/>
 
-<a href="https://sachinpatware.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-sachinpatware.me-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
+<a href="[https://sachinpatware.me](https://sachin-patware.netlify.app/)"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-sachinpatware.me-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
 <a href="https://linkedin.com/in/sachin-patware"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:sachinpatware10@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
