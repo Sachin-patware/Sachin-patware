@@ -159,13 +159,6 @@ Responsive **music streaming web app** inspired by Spotify, with interactive pla
 </tr>
 </table>
 
-<!-- ═══════════════════ PINNED REPOS (auto) ═══════════════════ -->
-<div align="center">
-
-<a href="https://github.com/Sachin-patware/ayurwell2.o"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sachin-patware&repo=ayurwell2.o&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="AyurWell" /></a>
-<a href="https://github.com/Sachin-patware/zoom-RTC"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sachin-patware&repo=zoom-RTC&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="SyncMeet" /></a>
-
-</div>
 
 
 ## 👯 Looking to Collaborate On
